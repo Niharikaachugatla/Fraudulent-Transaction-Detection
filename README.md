@@ -3,9 +3,9 @@
 This project aims to predict fraudulent transactions in financial data using machine learning models. The dataset contains transaction data, including features like **transaction amount**, **time**, and **device information**, with a target variable indicating whether a transaction is fraudulent. The notebook applies multiple models such as **Logistic Regression**, **Random Forest**, and **XGBoost** to classify fraudulent and non-fraudulent transactions. Techniques like **Monte Carlo Cross-Validation** and **Stratified Shuffle Split** are used to ensure the models' robustness and generalizability.
 
 ## **Research Questions**
-1. How can machine learning models predict fraudulent transactions with a high degree of accuracy and recall, especially in highly imbalanced datasets?
-2. Which features are the most influential in predicting fraud, and how can we interpret these using model explainability techniques?
-3. How do various models like **Logistic Regression**, **Random Forest**, and **XGBoost** compare in terms of performance and stability?
+1. Do advanced ML algorithms outperform traditional statistical approaches in classifying fraudulent vs. genuine transactions? 
+2. Which transaction attributes (amount, location, frequency) are most predictive of fraud? 
+3. How do different imbalance handling strategies affect the detection of rare fraudulent cases?
 
 ## **Dataset Details**
 - **Name:** Financial Transaction Dataset for Fraud Detection
@@ -39,12 +39,12 @@ This project aims to predict fraudulent transactions in financial data using mac
    ```bash
    pip install pandas matplotlib seaborn scikit-learn xgboost  imbalanced-learn
    ```
-3. Download the **Financial Fraud Dataset** or use your own dataset of transaction data.
+3. Download the **IEEE-CIS Fraud Detection Dataset** or use your own dataset of transaction data.
 4. Open the notebook in **Jupyter Notebook** or **Google Colab**.
 5. Execute all the cells to perform data preprocessing, model training, and evaluation.
 
 ## **Results**
-This project demonstrates the ability of machine learning models to predict fraudulent transactions with high accuracy and recall. **XGBoost** outperforms **Logistic Regression** and **Random Forest** in terms of performance, especially in dealing with imbalanced data. **SHAP analysis** provides insights into which features (e.g., **transaction amount**, **device** type) are most indicative of fraud.
+This project demonstrates the ability of machine learning models to predict fraudulent transactions with high accuracy and recall. **XGBoost** outperforms **Logistic Regression** and **Random Forest** in terms of performance, especially in dealing with imbalanced data.
 
 ## **Contributions**
 Feel free to contribute by:
